@@ -1,28 +1,28 @@
 class Fad < Formula
   desc "Upload, download, and install APK/AAB releases on Firebase App Distribution"
   homepage "https://github.com/ntsk/fad"
-  version "0.1.6"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ntsk/fad/releases/download/v0.1.6/fad-v0.1.6-aarch64-apple-darwin.tar.gz"
-      sha256 "1a0ac232f99487a2d3072ba912b9b1c474c9b8a4c33670e4e7b00d961f88a3c5"
+      url "https://github.com/ntsk/fad/releases/download/v0.2.0/fad-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "250c1d1a66f63adfd8f813057d048bb83a5aa2ba25aef96c1a3da19ac22ca6aa"
     end
     on_intel do
-      url "https://github.com/ntsk/fad/releases/download/v0.1.6/fad-v0.1.6-x86_64-apple-darwin.tar.gz"
-      sha256 "cd196ac89dc1921a91b61fe38141963317ad6a97bcdde96aeea0cc5b9323b4d9"
+      url "https://github.com/ntsk/fad/releases/download/v0.2.0/fad-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ed1bd27b2c3ba73fa47015950330afff55ccb4ef335cd158a02b17bee9395412"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ntsk/fad/releases/download/v0.1.6/fad-v0.1.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "88277b0c27f1e710ce5062a4d02b9b84e7e3f14673055543ddcf1215e4da6e1a"
+      url "https://github.com/ntsk/fad/releases/download/v0.2.0/fad-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7fb8905b68b950e14093f298231ae7f6a152af0e12690f7fddaa380b913618de"
     end
     on_intel do
-      url "https://github.com/ntsk/fad/releases/download/v0.1.6/fad-v0.1.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c59352b36cb2be9297b5a49c3f7e96eb12c02dbd25fd8e453b72b8db9cdfebe4"
+      url "https://github.com/ntsk/fad/releases/download/v0.2.0/fad-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "152af2447056fb978218c5beb8849da0e42e8cb19806efe52a6e51eb6c2a9ab2"
     end
   end
 
